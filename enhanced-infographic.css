@@ -1,0 +1,185 @@
+/* Enhanced Infographic Styles - Cached separately for optimal performance */
+
+/* Ayurvedic Color Schemes */
+:root {
+    --vata-primary: #4a90e2;    /* Calming blues for Vata balance */
+    --vata-secondary: #7bb3f0;
+    --vata-accent: #b3d9ff;
+
+    --pitta-primary: #2e7d32;   /* Cooling greens for Pitta balance */
+    --pitta-secondary: #4caf50;
+    --pitta-accent: #81c784;
+
+    --kapha-primary: #f57c00;   /* Warm oranges for Kapha balance */
+    --kapha-secondary: #ff9800;
+    --kapha-accent: #ffb74d;
+
+    /* Enhanced gradients */
+    --saffron-gradient: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #ffc107 100%);
+    --lotus-gradient: linear-gradient(135deg, #e91e63 0%, #ad1457 50%, #880e4f 100%);
+    --vedic-gradient: linear-gradient(135deg, #ff9800 0%, #d84315 100%);
+}
+
+/* Advanced Visual Effects */
+.infographic-container {
+    position: relative;
+    z-index: 1;
+}
+
+.benefit-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.benefit-section::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background:
+        conic-gradient(from 0deg, transparent, rgba(255,255,255,0.1), transparent),
+        radial-gradient(circle at center, rgba(255,255,255,0.05) 0%, transparent 70%);
+    animation: subtleRotate 15s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes subtleRotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Interactive Elements */
+.interactive-element {
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.interactive-element:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+.interactive-element:active {
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* Sanskrit Typography Enhancement */
+.sanskrit-text {
+    font-family: 'Noto Sans Devanagari', serif;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.sanskrit-text::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, currentColor, transparent);
+    opacity: 0.6;
+}
+
+/* Enhanced Progress Indicators */
+.progress-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.progress-fill {
+    position: relative;
+    height: 100%;
+    border-radius: 25px;
+    transition: all 2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* Accessibility Enhancements */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Focus indicators */
+.focus-visible {
+    outline: 3px solid var(--vata-primary);
+    outline-offset: 2px;
+    border-radius: 8px;
+}
+
+/* High contrast support */
+@media (prefers-contrast: high) {
+    .benefit-section {
+        border: 3px solid currentColor;
+        background: white;
+    }
+
+    .scientific-evidence,
+    .vedic-reference {
+        border: 2px solid currentColor;
+        background: #f8f9fa;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Print optimization */
+@media print {
+    .interactive-element,
+    .nav-controls {
+        display: none !important;
+    }
+
+    .benefit-section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+
+    .progress-container {
+        background: #f0f0f0;
+    }
+
+    .progress-fill {
+        background: #333;
+    }
+}

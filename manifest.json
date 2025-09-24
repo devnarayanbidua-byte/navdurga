@@ -1,0 +1,73 @@
+{
+  "name": "नवरात्रि: धर्म, विज्ञान और स्वास्थ्य का संगम",
+  "short_name": "Navratri Special",
+  "description": "नवरात्रि भारतीय संस्कृति का एक अद्वितीय पर्व है जो धार्मिक आस्था, वैज्ञानिक सिद्धांत, स्वास्थ्य लाभ और सामाजिक एकता का एक आदर्श संगम प्रस्तुत करता है।",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff6b35",
+  "orientation": "portrait-primary",
+  "lang": "hi",
+  "dir": "ltr",
+  "categories": ["education", "lifestyle", "health"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cpath fill='%23ff6b35' d='M96 0C43 0 0 43 0 96s43 96 96 96 96-43 96-96S149 0 96 0z'/%3E%3Cpath fill='%23fff' d='M96 32c-35.3 0-64 28.7-64 64s28.7 64 64 64 64-28.7 64-64-28.7-64-64-64zm0 112c-26.5 0-48-21.5-48-48s21.5-48 48-48 48 21.5 48 48-21.5 48-48 48z'/%3E%3Cpath fill='%23ff6b35' d='M112 64L96 80l-16-16c-4.7-4.7-12.3-4.7-17 0s-4.7 12.3 0 17l16 16-16 16c-4.7 4.7-4.7 12.3 0 17s12.3 4.7 17 0l16-16 16 16c4.7 4.7 12.3 4.7 17 0s4.7-12.3 0-17l-16-16 16-16c4.7-4.7 4.7-12.3 0-17s-12.3-4.7-17 0z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%23ff6b35' d='M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256 256-114.6 256-256S397.4 0 256 0z'/%3E%3Cpath fill='%23fff' d='M256 85.3c-94.1 0-170.7 76.6-170.7 170.7s76.6 170.7 170.7 170.7 170.7-76.6 170.7-170.7S350.1 85.3 256 85.3zm0 298.7c-70.6 0-128-57.4-128-128s57.4-128 128-128 128 57.4 128 128-57.4 128-128 128z'/%3E%3Cpath fill='%23ff6b35' d='M298.7 170.7L256 213.3l-42.7-42.7c-15.6-15.6-41-15.6-56.6 0s-15.6 41 0 56.6l42.7 42.7-42.7 42.7c-15.6 15.6-15.6 41 0 56.6s41 15.6 56.6 0l42.7-42.7 42.7 42.7c15.6 15.6 41 15.6 56.6 0s15.6-41 0-56.6l-42.7-42.7 42.7-42.7c15.6-15.6 15.6-41 0-56.6s-41-15.6-56.6 0z'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://pplx-res.cloudinary.com/image/upload/v1755447790/pplx_project_search_images/20a10d08e3200de44b676a4924c01095785f6d67.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "वैज्ञानिक दृष्टिकोण",
+      "short_name": "Science",
+      "description": "नवरात्रि के वैज्ञानिक पहलू",
+      "url": "/#scientific",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff6b35' d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/%3E%3C/svg%3E",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "स्वास्थ्य लाभ",
+      "short_name": "Health",
+      "description": "नवरात्रि के स्वास्थ्य लाभ",
+      "url": "/#health",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff6b35' d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/%3E%3C/svg%3E",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "सांस्कृतिक महत्व",
+      "short_name": "Culture",
+      "description": "नवरात्रि का सांस्कृतिक महत्व",
+      "url": "/#cultural",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff6b35' d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/%3E%3C/svg%3E",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

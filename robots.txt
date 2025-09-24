@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Important pages to crawl first
+Allow: /index.html
+Allow: /#introduction
+Allow: /#scientific
+Allow: /#health
+Allow: /#cultural
+
+# Allow CSS and JS files
+Allow: /styles.css
+Allow: /script.js
+Allow: /manifest.json
+
+# Block access to sensitive files (if any)
+Disallow: /private/
+Disallow: /admin/
+Disallow: /*.log$
+
+# Sitemap location
+Sitemap: https://your-domain.com/sitemap.xml
+
+# Crawl delay for respectful crawling
+Crawl-delay: 1
